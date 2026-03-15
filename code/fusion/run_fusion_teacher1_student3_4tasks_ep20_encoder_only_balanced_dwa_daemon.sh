@@ -2,10 +2,10 @@
 set -euo pipefail
 
 PROJECT_DIR="/home/featurize/work/MulTeacher"
-RUN_SCRIPT="${PROJECT_DIR}/run_fusion_teacher1_student3_4tasks_ep20_encoder_only_balanced_dwa_decoderB.sh"
+RUN_SCRIPT="${PROJECT_DIR}/run_fusion_teacher1_student3_4tasks_ep20_encoder_only_balanced_dwa.sh"
 LOG_DIR="${PROJECT_DIR}/logs"
-PID_FILE="${LOG_DIR}/fusion_teacher1_student3_4tasks_ep20_encoder_only_balanced_dwa_decoderB.pid"
-DAEMON_LOG="${LOG_DIR}/fusion_teacher1_student3_4tasks_ep20_encoder_only_balanced_dwa_decoderB_daemon.log"
+PID_FILE="${LOG_DIR}/fusion_teacher1_student3_4tasks_ep20_encoder_only_balanced_dwa.pid"
+DAEMON_LOG="${LOG_DIR}/fusion_teacher1_student3_4tasks_ep20_encoder_only_balanced_dwa_daemon.log"
 
 mkdir -p "${LOG_DIR}"
 
